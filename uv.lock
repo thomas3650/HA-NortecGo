@@ -1241,7 +1241,7 @@ dev = [
     { name = "actionlint-py" },
     { name = "mypy" },
     { name = "pre-commit" },
-    { name = "pynortecgo", specifier = "==0.13.0" },
+    { name = "pynortecgo", specifier = "==0.13.1" },
     { name = "pytest-cov" },
     { name = "pytest-homeassistant-custom-component", specifier = "==0.13.375" },
     { name = "ruff" },
@@ -2453,15 +2453,15 @@ wheels = [
 
 [[package]]
 name = "pynortecgo"
-version = "0.13.0"
+version = "0.13.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
     { name = "tenacity" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1a/9c/de0ae1a7d9e919c94d499ed54a4f33c87876bb4e9175696a2bb73822e255/pynortecgo-0.13.0.tar.gz", hash = "sha256:d7587928fe45020e3d6f935c75f2b69b9f269d78b7da0a13a633607a05011c60", size = 37356, upload-time = "2026-11-20T22:34:59.768Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ea/58/4394d2098795ad4e2ecbf903c317b1967219cebbbc8ad1a314ec2f0088c1/pynortecgo-0.13.1.tar.gz", hash = "sha256:41ec385a164cee5e227eb50aa4a4ea20a89059ca2f44b47caa2d08615e10063e", size = 37391, upload-time = "2026-12-16T21:26:03.887Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/38/6f/d43bd1904cfc7551ac8312d62d01e81459289e1646a62bcfab045acb6f65/pynortecgo-0.13.0-py3-none-any.whl", hash = "sha256:6aa54238236c5778bb4212b0488d31e2c52e7ccf5a856aaff1f19ce130b3ab64", size = 41944, upload-time = "2026-11-20T22:34:58.596Z" },
+    { url = "https://files.pythonhosted.org/packages/48/e3/57afed1be86d5ccece4827946a819dcd9dc00cae581d3dcf5893db00a288/pynortecgo-0.13.1-py3-none-any.whl", hash = "sha256:c890f78c5b42a60ac78f5b6082707e771de2c7f5366e73ba51613ae2651f6fda", size = 41946, upload-time = "2026-12-16T21:26:02.589Z" },
 ]
 
 [[package]]

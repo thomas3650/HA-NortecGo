@@ -6,6 +6,11 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+### Fixed
+
+- `pynortecgo` 0.13.1. Starting a charge failed every time again, because the Nortec Go service stopped
+  accepting the app version the client identified itself as.
+
 ## [0.8.0] - 2026-11-21
 
 ### Added

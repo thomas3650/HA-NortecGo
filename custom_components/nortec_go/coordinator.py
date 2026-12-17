@@ -12,7 +12,7 @@ from homeassistant.exceptions import (
 )
 from homeassistant.helpers import device_registry as dr, issue_registry as ir
 from homeassistant.helpers.event import async_call_later, async_track_time_change
-from homeassistant.helpers.typing import UNDEFINED
+from homeassistant.helpers.typing import Undefined
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
 from homeassistant.util import dt as dt_util
 from pynortecgo import (
@@ -467,7 +467,7 @@ class NortecGoCoordinator(DataUpdateCoordinator[NortecGoData]):
         registry.async_get_or_create(
             config_entry_id=self.config_entry.entry_id,
             identifiers={identifier},
-            name=vehicle.name or UNDEFINED,
+            name=vehicle.name or Undefined,
             translation_key=None if vehicle.name else "car",
             manufacturer=vehicle.brand or None,
             model=vehicle.model or None,

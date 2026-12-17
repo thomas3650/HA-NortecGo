@@ -43,13 +43,13 @@ class NortecGoCarEntity(NortecGoEntity):
             identifiers={car_device_identifier(coordinator.charger_id)}
         )
         if vehicle is not None and vehicle.name:
-            device_info["name"] = vehicle.name
+            device_info.name = vehicle.name
         else:
-            device_info["translation_key"] = "car"
+            device_info.translation_key = "car"
         if vehicle is not None and vehicle.brand:
-            device_info["manufacturer"] = vehicle.brand
+            device_info.manufacturer = vehicle.brand
         if vehicle is not None and vehicle.model:
-            device_info["model"] = vehicle.model
+            device_info.model = vehicle.model
         self._attr_device_info = device_info
 
     @property

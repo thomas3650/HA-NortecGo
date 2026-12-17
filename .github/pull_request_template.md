@@ -12,5 +12,5 @@ Closes #
 - [ ] `custom_components/nortec_go/quality_scale.yaml` updated (rules completed or changed)
 - [ ] `README.md` updated (user-visible changes)
 - [ ] No private data: IDs, tokens, emails, captures, raw API details, links into the private repo
-- [ ] `pytest-homeassistant-custom-component` bump → `hacs.json` `homeassistant` minimum raised
+- [ ] `pytest-homeassistant` bump → `hacs.json` `homeassistant` minimum raised
 - [ ] `pynortecgo` bump → its exception messages hold no secrets; new client model fields reviewed for redaction in diagnostics; new exception classes handled; the client's changelog read for breaking changes

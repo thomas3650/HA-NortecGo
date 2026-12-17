@@ -21,7 +21,7 @@ from pynortecgo import (
     UnsupportedAppVersionError,
 )
 import pytest
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.nortec_go.button import read_error
 from custom_components.nortec_go.const import DOMAIN

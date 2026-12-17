@@ -6,6 +6,8 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [0.8.3] - 2026-12-17
+
 ### Fixed
 
 - Stopped using Home Assistant APIs deprecated for Home Assistant 2027.12, removing the deprecation warnings in the log.

@@ -7,7 +7,7 @@ dependencies = []
 
 [dependency-groups]
 dev = [
-  "pytest-homeassistant-custom-component==0.13.375",
+  "pytest-homeassistant==2026.12.2",
   "pytest-cov",
   "ruff",
   "mypy",
@@ -21,6 +21,8 @@ dev = [
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "-p no:respx"
 testpaths = ["tests"]
 pythonpath = ["scripts"]
 
@@ -32,7 +34,7 @@ mypy_path = "scripts"
 explicit_package_bases = true
 
 [[tool.mypy.overrides]]
-module = ["pytest_homeassistant_custom_component.*"]
+module = ["pytest_homeassistant.*"]
 ignore_missing_imports = true
 
 [tool.ruff]

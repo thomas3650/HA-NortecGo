@@ -31,10 +31,7 @@ from pynortecgo import (
     VehicleNotFoundError,
 )
 import pytest
-from pytest_homeassistant_custom_component.common import (
-    MockConfigEntry,
-    async_fire_time_changed,
-)
+from pytest_homeassistant.common import MockConfigEntry, async_fire_time_changed
 
 from custom_components.nortec_go.charge_control import CHARGE_STATUS_OPTIONS
 from custom_components.nortec_go.const import DOMAIN, MISSING_SLOT_PRICE

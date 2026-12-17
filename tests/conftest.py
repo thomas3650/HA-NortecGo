@@ -20,7 +20,7 @@ from pynortecgo import (
     Vehicle,
 )
 import pytest
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.nortec_go.const import DOMAIN
 from custom_components.nortec_go.entry import tokens_to_data

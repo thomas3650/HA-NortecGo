@@ -1041,11 +1041,11 @@ wheels = [
 
 [[package]]
 name = "filelock"
-version = "4.2.1"
+version = "4.3.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d5/98/771d8ca889f220d7d7e352addf500666368f0fd081c6080a83767580c6e4/filelock-4.2.1.tar.gz", hash = "sha256:c4c937ccac2a813cee448e662a56366cfb374c0f8702e75f295c412cc1c5d5a3", size = 650997, upload-time = "2026-10-17T16:48:14.435Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6c/bf/a895b0b8e83d0a64d134f658e393e83998abfc22bbb8b58181ce55268706/filelock-4.3.0.tar.gz", hash = "sha256:143407310acf479e82d88068e3b9a6486f45fb410c0ed8729fe7359eaabeb6f1", size = 742199, upload-time = "2026-11-22T02:15:03.187Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/28/00/db89d339bc4ecdc8087fa7b8607ba22ffc27bf96286f340c9620bea428b3/filelock-4.2.1-py3-none-any.whl", hash = "sha256:7be2662e9e826b9bba28afc0f843a123280d799a2ea44bb5d35ccec67905ae44", size = 162455, upload-time = "2026-10-17T16:48:12.937Z" },
+    { url = "https://files.pythonhosted.org/packages/68/66/870b527908a06c7ec0e91239bd2c4d0bb22921efd4f915428b4e47d461a6/filelock-4.3.0-py3-none-any.whl", hash = "sha256:f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979", size = 244553, upload-time = "2026-11-22T02:15:01.667Z" },
 ]
 
 [[package]]
@@ -1241,7 +1241,7 @@ dev = [
     { name = "actionlint-py" },
     { name = "mypy" },
     { name = "pre-commit" },
-    { name = "pynortecgo", specifier = "==0.13.0" },
+    { name = "pynortecgo", specifier = "==0.13.1" },
     { name = "pytest-cov" },
     { name = "pytest-homeassistant-custom-component", specifier = "==0.13.375" },
     { name = "ruff" },
@@ -2453,15 +2453,15 @@ wheels = [
 
 [[package]]
 name = "pynortecgo"
-version = "0.13.0"
+version = "0.13.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
     { name = "tenacity" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1a/9c/de0ae1a7d9e919c94d499ed54a4f33c87876bb4e9175696a2bb73822e255/pynortecgo-0.13.0.tar.gz", hash = "sha256:d7587928fe45020e3d6f935c75f2b69b9f269d78b7da0a13a633607a05011c60", size = 37356, upload-time = "2026-11-20T22:34:59.768Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ea/58/4394d2098795ad4e2ecbf903c317b1967219cebbbc8ad1a314ec2f0088c1/pynortecgo-0.13.1.tar.gz", hash = "sha256:41ec385a164cee5e227eb50aa4a4ea20a89059ca2f44b47caa2d08615e10063e", size = 37391, upload-time = "2026-12-16T21:26:03.887Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/38/6f/d43bd1904cfc7551ac8312d62d01e81459289e1646a62bcfab045acb6f65/pynortecgo-0.13.0-py3-none-any.whl", hash = "sha256:6aa54238236c5778bb4212b0488d31e2c52e7ccf5a856aaff1f19ce130b3ab64", size = 41944, upload-time = "2026-11-20T22:34:58.596Z" },
+    { url = "https://files.pythonhosted.org/packages/48/e3/57afed1be86d5ccece4827946a819dcd9dc00cae581d3dcf5893db00a288/pynortecgo-0.13.1-py3-none-any.whl", hash = "sha256:c890f78c5b42a60ac78f5b6082707e771de2c7f5366e73ba51613ae2651f6fda", size = 41946, upload-time = "2026-12-16T21:26:02.589Z" },
 ]
 
 [[package]]

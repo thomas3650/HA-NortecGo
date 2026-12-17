@@ -6,6 +6,8 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [0.8.2] - 2026-12-17
+
 ### Changed
 
 - The integration now needs Home Assistant 2026.12.2 or later.
